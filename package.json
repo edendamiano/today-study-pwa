@@ -1,0 +1,21 @@
+{
+  "name": "today-study-pwa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "icons": "node tools/generate-icons.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node tools/update-dist-sw.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "verify:dist": "node tools/verify-dist.mjs",
+    "test": "node --test",
+    "check": "node --check src/app-core.js && node --check src/storage.js && node --check public/sw.js && node --check vite.config.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
