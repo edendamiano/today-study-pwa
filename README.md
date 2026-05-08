@@ -4,7 +4,7 @@
 
 预期部署地址：
 
-`https://oyivelicabid19-commits.github.io/today-study-pwa/`
+`https://edendamiano.github.io/today-study-pwa/`
 
 ## 功能
 
@@ -59,7 +59,7 @@ npm run verify:dist
 
 部署完成后访问：
 
-`https://oyivelicabid19-commits.github.io/today-study-pwa/`
+`https://edendamiano.github.io/today-study-pwa/`
 
 ## iPhone 添加到主屏幕
 
